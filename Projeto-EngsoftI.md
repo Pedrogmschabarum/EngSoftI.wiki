@@ -4,11 +4,8 @@ CHAPECÓ - UNOCHAPECÓ
 ESCOLA POLITÉCNICA
 
 Sistema de Locação Biblioteca
-...
 
 Pedro Guilherme Merisio Schabarum:
-...
-...
 
 Chapecó, 04 de Outubro de 2023
 

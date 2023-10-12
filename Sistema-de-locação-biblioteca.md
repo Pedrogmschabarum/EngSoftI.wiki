@@ -16,25 +16,38 @@ Pedro Guilherme Merisio Schabarum
 
 ## 1.1 Resumo do Projeto
 
-O sistema inicia-se quando o usuário faz a consulta de forma física, ou digitalmente, quando possível, do acervo disponível para empréstimo. Consultado o acervo disponível, o usuário desloca-se para o endereço físico dos itens, realiza a seleção dos mesmo e dirige-se para o local de registro de locação.
-Feito os devidos registros, o usuário recebe um comprovante de retirada dos itens, bem como recebe previamente a data para devolução dos mesmos.
-Previamente ao término do prazo, deve-se realizar a devolução ou renovação dos itens. Caso não sejam realizadas, deve-se cobrar multa
+* Visão Geral
+> Criar sistema de empréstimos de itens a ser usado em bibliotecas;
+
+* Clientes
+> Bibliotecas interessadas em digitalizar seu acervo e modernizar o processo de locação de itens
+
+* Objetivos
+>1. Otimazação de tempo no processo de consulta e localização dos itens do acervo, bem como o processo de locação;
+>2. Melhor controle de acervo e prazos de devolução;
+>3. Possibilidade de aplicação de multa;
 
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software.
+
+
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
-Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
+
+
 ## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 Descreve-se aqui a definição de todas as siglas, abreviações e termos usados.
 ## 1.5 Perspectiva do produto
+
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-Identificam-se aqui os modos requeridos de operação, tais como: Back-End-Front-End, Móvel, Stand-Alone, ...
+
+
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
 Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
 Número de ordem Requisito Detalhes 1 Configuração de ticket de venda e da Nota Fiscal Eletrônica Configuração dos campos de formulário com interface responsiva.
+
 ## 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
 Identificam-se aqui as principais funções que o produto desempenhará, descrevendo de forma sintética o objetivo de cada uma.
 Mais exemplos: Funções Básicas do sistema: R1.1 – Controle de materiais: monitoramento dos ingredientes e materiais necessários para a produção de alimentos, garantindo a qualidade dos produtos em estreita colaboração com os fornecedores. R1.2 – Garantia de qualidade e eficiência dos produtos finais: monitoramento do processo de produção e garantia de que todos os ingredientes e materiais estejam dentro dos padrões exigidos. R1.3 – Compra, armazenamento e controle de materiais: compras de materiais e ingredientes e gerenciar o armazenamento e controle deles. R1.4 – Produzir Alimentos: coordenar a utilização dos ingredientes e materiais no processo de fabricação dos alimentos. R1.5 – Controlar a produção com otimização do uso de materiais: trabalhar com os líderes de cada linha de produção para planejar e otimizar a utilização dos materiais. R1.6 – Controlar entrega de produtos e preferência de clientes: coordenar a entrega dos produtos acabados aos clientes, manter um registro de todas as vendas realizadas e fornecer informações sobre a demanda do mercado e as preferências dos clientes. R1.7 - Negociação com fornecedores: negociar os melhores preços com fornecedores para reduzir os custos de produção. R1.8 - Conformidade com normas de segurança alimentar e regulamentações governamentais: garantir que a produção esteja em conformidade com as normas de segurança alimentar e regulamentações governamentais. R1.9 - Planejamento de compras futuras: planejar futuras compras de ingredientes e materiais com base nas informações sobre a demanda do mercado e as preferências dos clientes.
+
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 Descrevem-se aqui as principais características dos grupos de usuários esperados para o produto, tais como cargo ou função, permissão de acesso, frequência de uso, nível de instrução, proficiência no processo de negócio e proficiência em informática.
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
@@ -71,6 +84,7 @@ Env ..> Pag #red;line:red;text:red : <>
 Prep ..> Env #red;line:red;text:red : <> Ent ..> Prep #red;line:red;text:red : <> Card ..> Sol #red;line:red;text:red : <>
 @enduml`
 Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
+
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 o Pré-condições para a realização do caso de uso; o Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de passos; o Fluxos alternativos do caso de uso; o Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir; o Observações.
 ## 2.3 Requisitos não-funcionais

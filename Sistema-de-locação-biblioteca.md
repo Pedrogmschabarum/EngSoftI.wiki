@@ -10,10 +10,16 @@ Pedro Guilherme Merisio Schabarum
 
 ### Chapecó, 09 de outubro de 2023.
 
+***
+
 # 1. Introdução
-##1.1 Resumo do Projeto (Descrição textual)
-Descreve-se aqui o sistema a ser desenvolvido.
-Exemplo:
+
+## 1.1 Resumo do Projeto
+
+O sistema inicia-se quando o usuário faz a consulta de forma física, ou digitalmente, quando possível, do acervo disponível para empréstimo. Consultado o acervo disponível, o usuário desloca-se para o endereço físico dos itens, realiza a seleção dos mesmo e dirige-se para o local de registro de locação.
+Feito os devidos registros, o usuário recebe um comprovante de retirada dos itens, bem como recebe previamente a data para devolução dos mesmos.
+Previamente ao término do prazo, deve-se realizar a devolução ou renovação dos itens. Caso não sejam realizadas, deve-se cobrar multa
+
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software.
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)

@@ -1,3 +1,13 @@
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td>
+<img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/BRASAO_UNO_AZUL.png align=right
+width="70"
+height="85"/>
+</td>
+</tr>
+<tr>
+</tbody>
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 
 # ESCOLA POLITÉCNICA
@@ -29,6 +39,7 @@ Pedro Guilherme Merisio Schabarum
 
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 
+> Uma combinação de linguagens de front-end e banco de dados para desenvolver aplicação web.
 
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
@@ -39,17 +50,40 @@ Descreve-se aqui a definição de todas as siglas, abreviações e termos usados
 
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 
+**Modo de operação baseado em interface gráfica de usuário (GUI):** o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas. Exemplo: consultar acervo disponível, fazer reservas e efetuar renovações.
+
+**Modo de operação baseado em navegador web:** o sistema é acessado por meio de um navegador web em um dispositivo conectado à internet. Os usuários interagem com o sistema por meio de uma interface web. Exemplo: o sistema do acervo é acessado por meio de um site, onde os usuários podem fazer consultas, reservas e renovações.
 
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
-Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
-Número de ordem Requisito Detalhes 1 Configuração de ticket de venda e da Nota Fiscal Eletrônica Configuração dos campos de formulário com interface responsiva.
 
 ## 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
-Identificam-se aqui as principais funções que o produto desempenhará, descrevendo de forma sintética o objetivo de cada uma.
-Mais exemplos: Funções Básicas do sistema: R1.1 – Controle de materiais: monitoramento dos ingredientes e materiais necessários para a produção de alimentos, garantindo a qualidade dos produtos em estreita colaboração com os fornecedores. R1.2 – Garantia de qualidade e eficiência dos produtos finais: monitoramento do processo de produção e garantia de que todos os ingredientes e materiais estejam dentro dos padrões exigidos. R1.3 – Compra, armazenamento e controle de materiais: compras de materiais e ingredientes e gerenciar o armazenamento e controle deles. R1.4 – Produzir Alimentos: coordenar a utilização dos ingredientes e materiais no processo de fabricação dos alimentos. R1.5 – Controlar a produção com otimização do uso de materiais: trabalhar com os líderes de cada linha de produção para planejar e otimizar a utilização dos materiais. R1.6 – Controlar entrega de produtos e preferência de clientes: coordenar a entrega dos produtos acabados aos clientes, manter um registro de todas as vendas realizadas e fornecer informações sobre a demanda do mercado e as preferências dos clientes. R1.7 - Negociação com fornecedores: negociar os melhores preços com fornecedores para reduzir os custos de produção. R1.8 - Conformidade com normas de segurança alimentar e regulamentações governamentais: garantir que a produção esteja em conformidade com as normas de segurança alimentar e regulamentações governamentais. R1.9 - Planejamento de compras futuras: planejar futuras compras de ingredientes e materiais com base nas informações sobre a demanda do mercado e as preferências dos clientes.
+
+Funções Básicas do sistema: 
+* R1.1 Melhorar o controle de acervo;
+* R1.2 Realizar consultas ao acervo à distância;
+* R1.3 Acompanhar estatus do item (locado ou não);
+* R1.4 Efetuar reserva de item;
+* R1.5 Efetuar renovação de itens locado;
+* R1.6 Registrar multa por atraso de devolução;
+* R1.7 Cadastrar usuário;
 
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-Descrevem-se aqui as principais características dos grupos de usuários esperados para o produto, tais como cargo ou função, permissão de acesso, frequência de uso, nível de instrução, proficiência no processo de negócio e proficiência em informática.
+
+<table border ="1">
+<tr>
+<td> Usuários</td>
+<td> Descrição</td>
+</tr>
+<tr>
+<td> Cliente</td>
+<td> Os usuários finais que acessam o sistema para consulta de acervo. Terão acesso a funcionalidades específicas do sistema, como consulta de acervo, reserva e renonação, além de terem acesso à informações do estado atual do item (reservado ou não), quantos dias faltam para a devolução e o valor da multa. Podem variar em nível de instrução.</td>
+<tr>
+<td> Bibliotecários (as)</td>
+<td> Os funcionários responsáveis por realizar processo de cadastro de usuário, registro de locação e devolução ecobrança de multa. Terão acesso a funcionalidades adicionais, como cadastrar usuário, registrar locação e devolução, efetuar a cobrança de multa e registrá-la. Nível de intrução médio ou equivalente.</td>
+</tr>
+</tr>
+</table>
+
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções dos desenvolvedores, tais como restrições legais.
 ## 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de bibliotecas e de sub-sistemas)

@@ -67,6 +67,7 @@ Funções Básicas do sistema:
 * R1.5 Efetuar renovação de itens locado;
 * R1.6 Registrar multa por atraso de devolução;
 * R1.7 Cadastrar usuário;
+* R1.8 Registrar empréstimo de itens do acervo;
 
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 
@@ -209,7 +210,7 @@ Sequências típicas de eventos:
 </tr>
 </table>
 
-### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Consultar acervo, Item 2.2.2.1:
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;">
 <tr>
@@ -329,7 +330,7 @@ Sequências típicas de eventos:
 </tr>
 </table>
 
-### 2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+### 2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Reservar item, Item 2.2.2.3:
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;">
 <tr>
@@ -387,6 +388,140 @@ else ([Sim]) <br>
 |Cliente(ator)| <br>
 stop <br>
 note right: Se dirigir ao balcão de atendimento para \nregularização de pendências; <br>
+endif <br>
+} <br>
+|Sistema| <br>
+stop <br>
+@enduml <br>
+</td>
+</tr>
+</table>
+
+### 2.2.2.5 Caso de uso expandido "Registrar empréstimo":
+
+Caso de Uso: Registrar empréstimo.
+Atores: Usuário e bibliotecário(a).
+Propósito: Realizar registro de empréstimo de item.
+Descrição: O  usuário se dirige ao balcão de atendimento para realizar registro de empréstimo.
+Tipo: Primário, essencial.
+Referência (as funções básicas): R1.2, R1.6, R1.7, R1.8
+
+Sequências típicas de eventos:
+
+<table border ="1">
+<tr>
+<td> Ação do usuário</td>
+<td> Ação do(a) bibliotecário(a)</td>
+<td> Resposta do sistema</td>
+</tr>
+<tr>
+<td> 1 Levar itens ao balcão de atendimento</td>
+<td> </td>
+<td> </td>
+<tr>
+<td> </td>
+<td> 2 Solicitar credenciais do usuário</td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> 3 Verificar se o usuário possui pendências e/ou atingiu limite máximos de itens locados</td>
+</tr>
+<tr>
+<td> </td>
+<td> 4 Fazer os devidos apontamentos para registrar empréstimos</td>
+<td> </td>
+</tr>
+<tr>
+<td> 5 Inserir senha para confirmação do empréstimo</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> 6 Emitir recibo de empréstimo</td>
+</tr>
+<tr>
+<td colspan="3"> Exceções </td>
+</tr>
+<tr>
+<td colspan="3"> O usuário pode desistir a qualquer momento de realizar o empréstimo</td>
+</tr>
+<tr>
+<td colspan="3"> O usuário pode possuir pendências ou ter atingido o número máximo de empréstimos simultâneos, impedindo novos empréstimo</td>
+</tr>
+<tr>
+<td colspan="3"> Nos passos 2 e 5 o usuário pode esquecer-se de suas credenciais </td>
+</tr>
+
+
+</table>
+
+### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.5:
+
+<table style="border-collapse: collapse; width: 100%; color: #000080;">
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/empr%C3%A9stimo%20caso%20de%20uso%20expandido.png?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 25%; border: 2px solid black;">
+@startuml <br>
+!theme cloudscape-design <br>
+<style> <br>
+activityDiagram { <br>
+FontName arial <br>
+FontSize 16 <br>
+diamond { <br>
+BackgroundColor #007FFF <br>
+FontColor White <br>
+FontName arial <br>
+FontSize 18 <br>
+} <br>
+arrow { <br>
+FontColor #FF0000 <br>
+FontName arial <br>
+FontSize 16 <br>
+} <br>
+partition { <br>
+FontSize 25 <br>
+RoundCorner 10 <br>
+BackgroundColor #F8F8FF <br>
+} <br>
+note { <br>
+FontColor #000000 <br>
+LineColor #20B2AA <br>
+BackgroundColor transparent <br>
+} <br>
+} <br>
+document { <br>
+LineColor #000000 <br>
+RoundCorner 30 <br>
+} <br>
+</style> <br>
+' --- Diagrama de Atividades --- <br>
+|Cliente| <br>
+start <br>
+partition SCL-SCMP{ <br>
+:1 - Levar itens ao balcão; <br>
+|Bibliotecário(a)| <br>
+:2 - Solicitar credenciais do usuário; <br>
+|Sistema| <br>
+:3 - Verificar se o usuário possui pendências e/ou \natingiu limite máximos de itens locados; <br>
+if(usuário possui pendências?) then([Não]) <br>
+|Bibliotecário(a)| <br>
+:4 - Fazer os devidos apontamentos \npara registrar empréstimos; <br>
+|Cliente| <br>
+:5 - Inserir senha para confirmação do empréstimo; <br>
+|Sistema| <br>
+:6 - Emitir recibo de empréstimo; <br>
+else ([Sim]) <br>
+|Cliente| <br>
+stop <br>
+note right: Regularizar pendências; <br>
 endif <br>
 } <br>
 |Sistema| <br>

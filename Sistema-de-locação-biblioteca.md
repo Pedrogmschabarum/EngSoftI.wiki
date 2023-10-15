@@ -164,6 +164,122 @@ Bibl ..> mult #blue;line:blue;text:blue <br>
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
+### 2.2.2.1 Caso de uso expandido "Consultar acervo":
+
+Caso de Uso: Consultar acervo.
+Atores: Usuário.
+Propósito: Consultar disponibilidade e localização de item para locar.
+Descrição: O usuário acessa a plataforma da biblioteca, afim de consultar disponibilidade de item para locação.
+Tipo: Primário, essencial.
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4
+
+Sequências típicas de eventos:
+
+<table border ="1">
+<tr>
+<td> Ação do ator</td>
+<td> Resposta do sistema</td>
+</tr>
+<tr>
+<td> 1 Consultar acervo</td>
+<td> </td>
+<tr>
+<td> 2 selecionar parâmetros de busca</td>
+<td> 3 retornar pesquisa</td>
+</tr>
+<tr>
+<td> 4 consultar dados do item desejado</td>
+<td> </td>
+</tr>
+<tr>
+<td> 5 fazer reserva</td>
+<td> 6 emitir recibo de resreva</td>
+</tr>
+<tr>
+<td colspan="2"> Exceções </td>
+</tr>
+<tr>
+<td> Nos passos 2 e 4 o usuário desiste da locação</td>
+<td> </td>
+</tr>
+<tr>
+<td> No passo 5 o usuário não pode realizar a locação devido a pendências anteriores</td>
+<td> </td>
+</tr>
+</tr>
+</table>
+
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+
+<table style="border-collapse: collapse; width: 100%; color: #000080;">
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/consulta%20acervo%20caso%20de%20uso%20expandido.png?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 25%; border: 2px solid black;">
+@startuml
+!theme cloudscape-design <br>
+<style> <br>
+activityDiagram { <br>
+FontName arial <br>
+FontSize 18 <br>
+diamond { <br>
+BackgroundColor #007FFF <br>
+FontColor White <br>
+FontName arial <br>
+FontSize 25 <br>
+} <br>
+arrow { <br>
+FontColor #FF0000 <br>
+FontName arial <br>
+FontSize 15 <br>
+} <br>
+partition { <br>
+FontSize 25 <br>
+RoundCorner 10 <br>
+BackgroundColor #F8F8FF <br>
+} <br>
+note { <br>
+FontColor #000000 <br>
+LineColor #20B2AA <br>
+BackgroundColor transparent <br>
+} <br>
+} <br>
+document { <br>
+LineColor #000000 <br>
+RoundCorner 30 <br>
+} <br>
+</style> <br>
+' --- Diagrama de Atividades --- <br>
+|Cliente(ator)| <br>
+start <br>
+partition SCL-SCMP{ <br>
+:1 - Consultar acervo; <br>
+:2 - Selecionar parâmetros de busca; <br>
+|Sistema| <br>
+:3 - Retornar pesquisa; <br>
+|Cliente(ator)| <br>
+:4 4 consultar dados do item desejado; <br>
+if (item locado?) then ([Sim]) <br>
+|Cliente(ator)| <br>
+:5 Fazer reserva; <br>
+|Sistema| <br>
+:6 - Fornecer recibo de reserva; <br>
+else ([Não]) <br>
+|Cliente(ator)| <br>
+stop <br>
+note right: Localizar item fisicamente; <br>
+endif <br>
+} <br>
+|Cliente(ator)| <br>
+stop <br>
+@enduml <br>
+</td>
+</tr>
+</table>
+
 ## 2.3 Requisitos não-funcionais
 
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)

@@ -116,7 +116,7 @@ O sistema inicia-se quando o usuário faz a consulta de forma física, ou digita
 </tr>
 <tr>
 <td style=&quot;width: 25%; border: 2px solid black;>
-<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/uml.png?raw=true align=middle>
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/principal%20uml.png?raw=true align=middle>
 </td>
 </tr>
 

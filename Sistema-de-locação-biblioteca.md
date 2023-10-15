@@ -143,13 +143,16 @@ usecase "Devolver itens" as dev <br>
 user -right-- cs #blue;line:blue;line.bold;text:blue <br>
 user -right- loc #blue;line:blue;line.bold;text:blue <br>
 user -right- dev #blue;line:blue;line.bold;text:blue <br>
-Bibl -left- lev #blue;line:blue;line.bold;text:blue <br>
+user -right- lev #blue;line:blue;line.bold;text:blue <br>
 Bibl -left- reg  #blue;line:blue;line.bold;text:blue <br>
 Bibl -left- dev  #blue;line:blue;line.bold;text:blue <br>
 loc ..> cs #red;line:red;text:red : <Extend> <br>
 lev ..> loc  #red;line:red;text:red : <Extend> <br>
 reg ..> lev  #red;line:red;text:red : <Extend> <br>
+dev ..> reg  #red;line:red;text:red : <Include> <br>
 em ..> reg  #red;line:red;text:red : <Include> <br>
+mult ..> reg  #red;line:red;text:red : <Extend> <br>
+rev ..> reg  #red;line:red;text:red : <Extend> <br>
 user ..> rev #blue;line:blue;text:blue <br>
 user ..> mult #blue;line:blue;text:blue <br>
 Bibl ..> rev #blue;line:blue;text:blue <br>

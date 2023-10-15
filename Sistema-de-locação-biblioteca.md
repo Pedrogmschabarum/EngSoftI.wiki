@@ -91,11 +91,13 @@ Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções
 Descrevem-se aqui fatores que não são restrições limitativas do desempenho, como na subseção anterior, mas fatores cuja alteração requer modificações na ER, como, por exemplo, versão a ser utilizada do ambiente operacional ou plataforma de desenvolvimento.
 
 # 2 Requisitos específicos
+
 ## 2.1 Interfaces externas
+
 ### 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
-Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto.
+
 ### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
-Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos: ● Um esboço do layout gráfico sugerido para a interface; ● Uma descrição dos relacionamentos com outras interfaces; ● Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface; ● Uma lista dos campos de dados da interface; ● Uma lista dos comandos da interface; ● BPM;
+
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
@@ -124,18 +126,18 @@ Incluir todos os casos de uso que se pretende implementar em uma liberação. Po
 o Pré-condições para a realização do caso de uso; o Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de passos; o Fluxos alternativos do caso de uso; o Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir; o Observações.
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
-Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
+
 ###2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
-Descrevem-se aqui estruturas lógicas de dados persistentes (que mantém seu valor após a execução do programa) que sejam usadas pelo produto. Cada estrutura de dados pode ser, por exemplo, um arquivo convencional ou uma tabela em um banco de dados. INCLUIR AQUI O MODELO DE BANCO DE DADOS
+
 ### 2.3.3 Restrições ao desenho
-Restrições de projeto impostas por padrões externos, com influência da legislação, tipo legislação fiscal municipal, estadual e federal.
+
 ### 2.3.4 Atributos de Qualidade
-Indica os atributos de qualidade, seguindo as características e subcaracterísticas recomendadas pela norma ISO-9126, ou mais atual.
+
 ## 2.4 Objetos/Classes
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
 ### 2.4.3 Contratos (das Operações do DSS)
-### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos). Atribuição de responsabilidades com GRASP (General Responsibility Assignment Software Patterns) que são um conjunto de princípios e diretrizes para atribuição de responsabilidades em projetos de software orientados a objetos.
+### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos). 
 
 # 3 Análise de UCP
 As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).

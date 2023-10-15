@@ -101,26 +101,63 @@ Descrevem-se aqui fatores que não são restrições limitativas do desempenho, 
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
-`@startuml !theme cloudscape-design top to bottom direction
-!define BACKGROUND_COLOR white skinparam backgroundColor BACKGROUND_COLOR
-actor Atendente as Atend
-actor Caixa as Caixa
-actor Cliente as Cli
-actor Cozinheiro as Cozin
-Atend <|-- Caixa #orange;line:orange;line.bold;text:orange
-rectangle "SISTEMA DE COMPRA DE MATERIA PRIMA - SCMP" as Sistema #white;line:black;line.bold;text:black; { usecase "Atender Cliente" as At
-usecase "Consultar Cardápio" as Card
-usecase "Solicitar Lanche" as Sol
-usecase "Pagar" as Pag
-usecase "Aguardar Entrega" as Ag
-usecase "Enviar Pedido\n à Cozinha" as Env
-usecase "Preparar Lanche" as Prep
-usecase "Entregar Lanche" as Ent
-} Cli -right- Sol #blue;line:blue;line.bold;text:blue Cli -right- Card #blue;line:blue;line.bold;text:blue Cli -right- Pag #blue;line:blue;line.bold;text:blue Cli -right- Ent #blue;line:blue;line.bold;text:blue Cli -right- Ag #blue;line:blue;line.bold;text:blue (At) <|-- (Ent) #orange;line:orange;line.bold;text:orange Atend -- At #blue;line:blue;line.bold;text:blue Caixa -- Pag #blue;line:blue;line.bold;text:blue Caixa -- Env #blue;line:blue;line.bold;text:blue Cozin -left- Prep #blue;line:blue;line.bold;text:blue Cozin -left- Ent #blue;line:blue;line.bold;text:blue
-Env ..> Pag #red;line:red;text:red : <>
-Prep ..> Env #red;line:red;text:red : <> Ent ..> Prep #red;line:red;text:red : <> Card ..> Sol #red;line:red;text:red : <>
-@enduml`
-Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
+<table style=&quot;border-collapse: collapse; width: 100%; color: #000080;>
+<thead style=&quot;width: 25%; border: 2px solid black;>
+<th style=&quot;width: 25%; border: 2px solid black;>
+Diagrama de Casos de Uso
+</th>
+</thead>
+<tr>
+<td colspan=&quot;2&quot; class=&quot;bold-title>
+<b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição
+Textual.)</b>
+O sistema inicia-se quando o usuário faz a consulta de forma física, ou digitalmente, quando possível, do acervo disponível para empréstimo. Consultado o acervo disponível, o usuário desloca-se para o endereço físico dos itens, realiza a seleção dos mesmo e dirige-se para o local de registro de locação. Feito os devidos registros, o usuário recebe um comprovante de retirada dos itens, bem como recebe previamente a data para devolução dos mesmos.Previamente ao término do prazo, deve-se realizar a devolução ou renovação dos itens. Caso não sejam realizadas, deve-se cobrar multa
+</td>
+</tr>
+<tr>
+<td style=&quot;width: 25%; border: 2px solid black;>
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/uml.png?raw=true align=middle>
+</td>
+</tr>
+
+<tr>
+<td style=&quot;width: 25%; border: 2px solid black;>
+@startuml <br>
+!theme cloudscape-design <br>
+top to bottom direction <br>
+!define BACKGROUND_COLOR white <br>
+skinparam backgroundColor BACKGROUND_COLOR <br>
+actor Usuário as user <br>
+actor Bibliotecário as Bibl <br>
+rectangle "Sistema de locação de itens - SiLi" as Sistema #white;line:black;line.bold;text:black; {  <br>
+usecase "Consultar acervo" as cs <br>
+usecase "Localizar itens" as loc <br>
+usecase "Levar itens ao balção" as lev <br>
+usecase "Registrar empréstimo" as reg <br>
+usecase "Emitir recibo"  as em <br>
+usecase "Renovar empréstimo" as rev <br>
+usecase "Multar" as mult <br>
+usecase "Devolver itens" as dev <br>
+ <br>
+} <br>
+user -right-- cs #blue;line:blue;line.bold;text:blue <br>
+user -right- loc #blue;line:blue;line.bold;text:blue <br>
+user -right- dev #blue;line:blue;line.bold;text:blue <br>
+Bibl -left- lev #blue;line:blue;line.bold;text:blue <br>
+Bibl -left- reg  #blue;line:blue;line.bold;text:blue <br>
+Bibl -left- dev  #blue;line:blue;line.bold;text:blue <br>
+loc ..> cs #red;line:red;text:red : <Extend> <br>
+lev ..> loc  #red;line:red;text:red : <Extend> <br>
+reg ..> lev  #red;line:red;text:red : <Extend> <br>
+em ..> reg  #red;line:red;text:red : <Include> <br>
+user ..> rev #blue;line:blue;text:blue <br>
+user ..> mult #blue;line:blue;text:blue <br>
+Bibl ..> rev #blue;line:blue;text:blue <br>
+Bibl ..> mult #blue;line:blue;text:blue <br>
+@enduml <br>
+</td>
+</tbody>
+</table> 
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 o Pré-condições para a realização do caso de uso; o Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de passos; o Fluxos alternativos do caso de uso; o Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir; o Observações.

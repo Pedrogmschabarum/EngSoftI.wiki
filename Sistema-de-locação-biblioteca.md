@@ -31,19 +31,22 @@ Pedro Guilherme Merisio Schabarum
 > Criar sistema de empréstimos de itens a ser usado em bibliotecas;
 
 * Clientes
-> Bibliotecas interessadas em digitalizar seu acervo e modernizar o processo de locação de itens
+> Bibliotecas interessadas em digitalizar seu acervo e modernizar o processo de locação de itens;
 
 * Objetivos
->1. Otimazação de tempo no processo de consulta e localização dos itens do acervo, bem como o processo de locação;
+>1. Otimização de tempo no processo de consulta e localização dos itens do acervo, bem como o processo de locação;
 >2. Melhor controle de acervo e prazos de devolução;
 >3. Possibilidade de aplicação de multa;
 
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 
-> Uma combinação de linguagens de front-end e banco de dados para desenvolver aplicação web.
+> Visual Studio Code: desenvolvimento de front-end;
+> JavaScript: interações com o usuário;
+> SQL Developer: banco de dados;
 
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
+> O usuário da biblioteca poderá acessar o sistema por meio de um equipamento conectado a internet;
 
 ## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 Descreve-se aqui a definição de todas as siglas, abreviações e termos usados.
@@ -62,7 +65,7 @@ Descreve-se aqui a definição de todas as siglas, abreviações e termos usados
 Funções Básicas do sistema: 
 * R1.1 Melhorar o controle de acervo;
 * R1.2 Realizar consultas ao acervo à distância;
-* R1.3 Acompanhar estatus do item (locado ou não);
+* R1.3 Acompanhar status do item (locado ou não);
 * R1.4 Efetuar reserva de item;
 * R1.5 Efetuar renovação de itens locado;
 * R1.6 Registrar multa por atraso de devolução;
@@ -78,10 +81,10 @@ Funções Básicas do sistema:
 </tr>
 <tr>
 <td> Cliente</td>
-<td> Os usuários finais que acessam o sistema para consulta de acervo. Terão acesso a funcionalidades específicas do sistema, como consulta de acervo, reserva e renonação, além de terem acesso à informações do estado atual do item (reservado ou não), quantos dias faltam para a devolução e o valor da multa. Podem variar em nível de instrução.</td>
+<td> Os usuários finais que acessam o sistema para consulta de acervo. Terão acesso a funcionalidades específicas do sistema, como consulta de acervo, reserva e renovação, além de terem acesso à informações do estado atual do item (reservado ou não), quantos dias faltam para a devolução e o valor da multa. Podem variar em nível de instrução.</td>
 <tr>
 <td> Bibliotecários (as)</td>
-<td> Os funcionários responsáveis por realizar processo de cadastro de usuário, registro de locação e devolução ecobrança de multa. Terão acesso a funcionalidades adicionais, como cadastrar usuário, registrar locação e devolução, efetuar a cobrança de multa e registrá-la. Nível de intrução médio ou equivalente.</td>
+<td> Os funcionários responsáveis por realizar processo de cadastro de usuário, registro de locação e devolução e cobrança de multa. Terão acesso a funcionalidades adicionais, como cadastrar usuário, registrar locação e devolução, efetuar a cobrança de multa e registrá-la. Nível de instrução médio ou equivalente.</td>
 </tr>
 </tr>
 </table>
@@ -112,7 +115,7 @@ Diagrama de Casos de Uso
 <td colspan=&quot;2&quot; class=&quot;bold-title>
 <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição
 Textual.)</b>
-O sistema inicia-se quando o usuário faz a consulta de forma física, ou digitalmente, quando possível, do acervo disponível para empréstimo. Consultado o acervo disponível, o usuário desloca-se para o endereço físico dos itens, realiza a seleção dos mesmo e dirige-se para o local de registro de locação. Feito os devidos registros, o usuário recebe um comprovante de retirada dos itens, bem como recebe previamente a data para devolução dos mesmos.Previamente ao término do prazo, deve-se realizar a devolução ou renovação dos itens. Caso não sejam realizadas, deve-se cobrar multa
+O sistema inicia-se quando o usuário faz a consulta de forma física, ou digitalmente, quando possível, do acervo disponível para empréstimo. Consultado o acervo disponível, o usuário desloca-se para o endereço físico dos itens, realiza a seleção dos mesmo e dirige-se para o local de registro de locação. Feito os devidos registros, o usuário recebe um comprovante de retirada dos itens, bem como recebe previamente a data para devolução dos mesmos. Previamente ao término do prazo, deve-se realizar a devolução ou renovação dos itens. Caso não sejam realizadas, deve-se cobrar multa
 </td>
 </tr>
 <tr>
@@ -194,7 +197,7 @@ Sequências típicas de eventos:
 </tr>
 <tr>
 <td> 5 fazer reserva</td>
-<td> 6 emitir recibo de resreva</td>
+<td> 6 emitir recibo de reserva</td>
 </tr>
 <tr>
 <td colspan="2"> Exceções </td>
@@ -459,7 +462,7 @@ Sequências típicas de eventos:
 
 </table>
 
-### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.5:
+### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Registrar empréstimo, Item 2.2.2.5:
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;">
 <tr>

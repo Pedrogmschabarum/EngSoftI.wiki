@@ -549,6 +549,88 @@ stop <br>
 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 
+<table style="border-collapse: collapse; width: 100%; color: #000080;">
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/diagrama%20de%20classes.png?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 25%; border: 2px solid black;">
+@startuml<br>
+!theme plain<br>
+<br>
+skin rose<br>
+<br>
+title Diagrama de Classes<br>
+<br>
+skinparam componentStyle uml2<br>
+<br>
+class Item {<br>
+  String nome do item<br>
+  String especificações do item<br>
+  String Código de registro<br>
+  String Código do endereço físico<br>
+  ==<br>
+  alteraEnderecoItem()<br>
+  deletaCadastroItem()<br>
+}<br>
+<br>
+class Usuário{<br>
+  String nome<br>
+  Int idade<br>
+  String Código de cadastro<br>
+  Lista de itens locados<br>
+  Histórico de locação<br>
+  ..private..<br>
+  String Endereço de e-mail<br>
+  String Contato telefônico<br>
+  -- crypted --<br>
+  String password<br>
+  ==<br>
+  reservaItem()<br>
+  consultaItem()<br>
+  renovaItem()<br>
+}<br>
+<br>
+class Bibliotecária{<br>
+  String nome<br>
+  Int idade<br>
+  String Código de cadastro<br>
+  -- crypted --<br>
+  String password<br>
+  ==<br>
+  cadastraUsuario()<br>
+  registraLocacao()<br>
+  registraDevolucao()<br>
+  cobraMulta()<br>
+}<br>
+<br>
+class Sistema{<br>
+  Acervo<br>
+  Lista de usuários<br>
+  Lista de bibliotecários<br>
+  ==<br>
+  cadastraUsuario()<br>
+  registraLocacao()<br>
+  emiteRecibo()<br>
+  registraDevolucao()<br>
+  cobraMulta()<br>
+  alteraEnderecoItem()<br>
+  deletaCadastroItem()<br>
+}<br>
+<br>
+Item "0..2"--- "0..*"Usuário<br>
+Bibliotecária "0..*"--- "0..*"Usuário<br>
+Bibliotecária "0..*"--- "0..*"Item<br>
+Bibliotecária "*"--- "*"Sistema<br>
+Usuário "*"--- "*"Sistema<br>
+Item "*"--- "*" Sistema<br>
+@enduml<br>
+</td>
+</tr>
+</table>
+
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
 
 ### 2.4.3 Contratos (das Operações do DSS)

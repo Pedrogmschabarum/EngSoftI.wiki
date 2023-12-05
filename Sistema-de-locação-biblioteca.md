@@ -552,7 +552,7 @@ stop <br>
 <table style="border-collapse: collapse; width: 100%; color: #000080;">
 <tr>
 <td style"width: 10%; border: 2px solid black;">
-<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Diagrama%20de%20classes.png?raw=true align=center>
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/diagrama%20de%20classes.png?raw=true align=center>
 </td>
 </tr>
 <tr>
@@ -570,65 +570,45 @@ title Diagrama de Classes<br>
 skinparam componentStyle uml2<br>
 <br>
 class Item {<br>
-String nome do item<br>
-String especificações do item<br>
-String Código de registro<br>
-String Código do endereço físico<br>
-==<br>
-alteraEnderecoItem()<br>
-deletaCadastroItem()<br>
+ Nome : string<br>
+ especificações : string<br>
+ Código_de_registro : string<br>
+ Código_do_endereço_físico : string<br>
 }<br>
 <br>
 class Usuário{<br>
-String nome<br>
-Int idade<br>
-String Código de cadastro<br>
-Lista de itens locados<br>
-Histórico de locação<br>
+Nome : string<br>
+Idade : int<br>
+Código_de_cadastro : string<br>
+Lista_de_itens_locados<br>
+Histórico_de_locação<br>
 ..private..<br>
-String Endereço de e-mail<br>
-String Contato telefônico<br>
+Endereço_de_e-mail : string<br>
+Contato_telefônico : string<br>
 -- crypted --<br>
-String password<br>
-==<br>
-reservaItem()<br>
-consultaItem()<br>
-renovaItem()<br>
+password : string<br>
 }<br>
 <br>
 class Bibliotecária{<br>
-String nome<br>
-Int idade<br>
-String Código de cadastro<br>
+Nome : string<br>
+Idade : int<br>
+Código_de_cadastro : string<br>
 -- crypted --<br>
-String password<br>
-==<br>
-cadastraUsuario()<br>
-registraLocacao()<br>
-registraDevolucao()<br>
-cobraMulta()<br>
+password : string<br>
 }<br>
 <br>
 class Sistema{<br>
 Acervo<br>
-Lista de usuários<br>
-Lista de bibliotecários<br>
-==<br>
-cadastraUsuario()<br>
-registraLocacao()<br>
-emiteRecibo()<br>
-registraDevolucao()<br>
-cobraMulta()<br>
-alteraEnderecoItem()<br>
-deletaCadastroItem()<br>
+Lista_de_usuários<br>
+Lista_de_bibliotecários<br>
 }<br>
 <br>
 Item "0..10"-left- "0..2"Usuário<br>
 Bibliotecária "0..*"-right- "0..*"Usuário<br>
 Bibliotecária "0..*"-left- "0..*"Item<br>
-Bibliotecária "*"-down- "*"Sistema<br>
-Usuário "*"-down- "*"Sistema<br>
-Item "*"-down- "*" Sistema<br>
+Bibliotecária "*"-down- "1"Sistema<br>
+Usuário "*"-down- "1"Sistema<br>
+Item "*"-down- "1" Sistema<br>
 @enduml<br>
 </td>
 </tr>

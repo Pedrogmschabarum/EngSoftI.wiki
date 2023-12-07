@@ -552,7 +552,7 @@ stop <br>
 <table style="border-collapse: collapse; width: 100%; color: #000080;">
 <tr>
 <td style"width: 10%; border: 2px solid black;">
-<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/diagrama%20de%20classes.png?raw=true align=center>
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Diagrama%20de%20classes.png?raw=true align=center>
 </td>
 </tr>
 <tr>
@@ -560,8 +560,8 @@ stop <br>
 @startuml<br>
 !theme plain<br>
 <br>
-skinparam nodesep 100<br>
-skinparam ranksep 0<br>
+skinparam nodesep 80<br>
+skinparam ranksep 80<br>
 <br>
 skin rose<br>
 <br>
@@ -570,33 +570,26 @@ title Diagrama de Classes<br>
 skinparam componentStyle uml2<br>
 <br>
 class Item {<br>
- Nome : string<br>
- especificações : string<br>
- Código_de_registro : string<br>
- Código_do_endereço_físico : string<br>
+Nome : string<br>
+especificações : string<br>
+Código_de_registro : string<br>
+Código_do_endereço_físico : string<br>
 }<br>
-<br>
+
 class Usuário{<br>
 Nome : string<br>
 Idade : int<br>
 Código_de_cadastro : string<br>
 Lista_de_itens_locados<br>
 Histórico_de_locação<br>
-..private..<br>
-Endereço_de_e-mail : string<br>
-Contato_telefônico : string<br>
--- crypted --<br>
-password : string<br>
 }<br>
-<br>
+
 class Bibliotecária{<br>
 Nome : string<br>
 Idade : int<br>
 Código_de_cadastro : string<br>
--- crypted --<br>
-password : string<br>
 }<br>
-<br>
+
 class Sistema{<br>
 Acervo<br>
 Lista_de_usuários<br>

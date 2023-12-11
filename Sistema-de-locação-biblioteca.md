@@ -616,6 +616,59 @@ Item "*"-down- "1" Sistema<br>
 # 3 Análise de UCP
 As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).
 
+<table>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0001.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0002.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0003.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0004.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0005.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0006.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0007.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0008.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0009.jpg?raw=true align=center>
+</td>
+</tr>
+<tr>
+<td style"width: 10%; border: 2px solid black;">
+<img src=https://github.com/Pedrogmschabarum/EngSoftI/blob/main/Tabela%20de%20custo%20-%20imagem/tabela%20de%20custo_page-0010.jpg?raw=true align=center>
+</td>
+</tr>
+</table>
+
 Referências:
 IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
 IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering
